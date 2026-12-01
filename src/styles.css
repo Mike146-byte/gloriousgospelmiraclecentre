@@ -117,6 +117,10 @@
   --church-mist: oklch(0.94 0.024 215);
   --church-paper: oklch(0.985 0.007 218);
   --church-white: oklch(0.995 0.003 224);
+  --church-black: oklch(0.12 0 0);
+  --church-on-dark: oklch(0.98 0 0);
+  --church-on-dark-muted: oklch(0.78 0 0);
+  --church-dark-border: oklch(1 0 0 / 18%);
   --church-deep-foreground: oklch(0.96 0.014 216);
 }
 
@@ -672,18 +676,19 @@
 
 .pastors-section {
   display: grid;
-  width: min(100%, 1160px);
-  margin-inline: auto;
+  width: 100%;
   grid-template-columns: minmax(0, 1.05fr) minmax(0, 0.95fr);
   align-items: center;
   gap: clamp(38px, 7vw, 92px);
-  padding: 88px 24px 96px;
+  padding: 88px max(24px, calc((100vw - 1160px) / 2)) 96px;
+  background: var(--church-black);
+  color: var(--church-on-dark);
 }
 
 .pastors-portrait-wrap {
   overflow: hidden;
-  border: 1px solid oklch(0.45 0.06 236 / 14%);
-  background: var(--church-mist);
+  border: 1px solid var(--church-dark-border);
+  background: var(--church-black);
 }
 
 .pastors-portrait {
@@ -696,7 +701,7 @@
 
 .pastors-content h2 {
   margin: 13px 0 12px;
-  color: var(--church-ink);
+  color: var(--church-on-dark);
   font-family: var(--font-display);
   font-size: clamp(38px, 4.5vw, 56px);
   font-weight: 400;
@@ -706,7 +711,7 @@
 .pastors-intro {
   max-width: 390px;
   margin: 0;
-  color: var(--muted-foreground);
+  color: var(--church-on-dark-muted);
   font-size: 15px;
   line-height: 1.75;
 }
@@ -714,7 +719,7 @@
 .pastor-names {
   display: grid;
   margin-top: 32px;
-  border-top: 1px solid var(--border);
+  border-top: 1px solid var(--church-dark-border);
   grid-template-columns: repeat(2, minmax(0, 1fr));
 }
 
@@ -724,7 +729,7 @@
 
 .pastor-names > div + div {
   padding-left: 18px;
-  border-left: 1px solid var(--border);
+  border-left: 1px solid var(--church-dark-border);
 }
 
 .pastor-role {
@@ -735,7 +740,7 @@
 
 .pastor-names h3 {
   margin: 8px 0 0;
-  color: var(--church-ink);
+  color: var(--church-on-dark);
   font-family: var(--font-display);
   font-size: clamp(19px, 2vw, 24px);
   font-weight: 400;
@@ -744,14 +749,15 @@
 
 .pastor-bio {
   margin: 10px 0 0;
-  color: var(--muted-foreground);
+  color: var(--church-on-dark-muted);
   font-size: 13px;
   line-height: 1.65;
 }
 
 .history-section {
-  border-block: 1px solid var(--border);
-  background: var(--church-white);
+  border-block: 1px solid var(--church-dark-border);
+  background: var(--church-black);
+  color: var(--church-on-dark);
 }
 
 .history-inner {
@@ -767,7 +773,7 @@
 .history-copy h2 {
   max-width: 510px;
   margin: 13px 0 18px;
-  color: var(--church-ink);
+  color: var(--church-on-dark);
   font-family: var(--font-display);
   font-size: clamp(38px, 4.3vw, 54px);
   font-weight: 400;
@@ -777,13 +783,13 @@
 .history-copy > p:not(.eyebrow) {
   max-width: 510px;
   margin: 0 0 13px;
-  color: var(--muted-foreground);
+  color: var(--church-on-dark-muted);
   font-size: 14px;
   line-height: 1.8;
 }
 
 .history-foundation {
-  border-top: 1px solid var(--border);
+  border-top: 1px solid var(--church-dark-border);
 }
 
 .history-point {
@@ -792,7 +798,7 @@
   grid-template-columns: 42px minmax(0, 1fr);
   align-items: center;
   gap: 16px;
-  border-bottom: 1px solid var(--border);
+  border-bottom: 1px solid var(--church-dark-border);
   padding-block: 17px;
 }
 
@@ -806,7 +812,7 @@
 
 .history-point h3 {
   margin: 0;
-  color: var(--church-ink);
+  color: var(--church-on-dark);
   font-family: var(--font-display);
   font-size: 22px;
   font-weight: 400;
@@ -814,7 +820,7 @@
 
 .history-point p {
   margin: 4px 0 0;
-  color: var(--muted-foreground);
+  color: var(--church-on-dark-muted);
   font-size: 13px;
   line-height: 1.6;
 }
@@ -999,33 +1005,38 @@
   isolation: isolate;
   padding: 92px 24px 100px;
   background: transparent;
+  color: var(--church-on-dark);
   text-align: center;
+}
+
+.closing-section .ambient-background::after {
+  background: color-mix(in oklab, var(--church-black) 84%, transparent);
 }
 
 .closing-section h2 {
   max-width: 830px;
   margin: 14px auto 0;
-  color: var(--church-ink);
+  color: var(--church-on-dark);
   font-size: clamp(34px, 5vw, 56px);
   line-height: 1.12;
 }
 
 .closing-reference {
   margin: 18px 0 24px;
-  color: var(--muted-foreground);
+  color: var(--church-on-dark-muted);
   font-size: 13px;
 }
 
 .closing-button {
-  border-color: oklch(0.38 0.069 241 / 48%);
+  border-color: var(--church-dark-border);
   background: transparent;
-  color: var(--church-ink);
+  color: var(--church-on-dark);
   font-size: 13px;
 }
 
 .closing-button:hover {
-  background: oklch(0.93 0.032 215);
-  color: var(--church-ink);
+  background: oklch(1 0 0 / 12%);
+  color: var(--church-on-dark);
 }
 
 .site-footer {
