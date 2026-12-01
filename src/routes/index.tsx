@@ -4,6 +4,9 @@ import { ArrowDown, ArrowUpRight, BookOpen, Clock3, Globe2, HeartHandshake, MapP
 import { Button } from "@/components/ui/button";
 import worshipGathering from "@/assets/worship-gathering.jpg";
 import kenyanWorship from "@/assets/kenyan-worship.jpg";
+import kenyanCrusadeCrowd from "@/assets/kenyan-crusade-crowd.jpg";
+import kenyanDeliverancePrayer from "@/assets/kenyan-deliverance-prayer.jpg";
+import kenyanEvangelismCrusade from "@/assets/kenyan-evangelism-crusade.jpg";
 import pastorsPortrait from "@/assets/pastors-vincent.jpg.asset.json";
 
 const scriptures = [
@@ -203,6 +206,64 @@ function HomePage() {
                   <p>Lives and nations transformed for the glory of Jesus Christ.</p>
                 </div>
               </article>
+            </div>
+          </div>
+        </section>
+
+        <section className="crusades-section" id="crusades" aria-labelledby="crusades-heading">
+          <div className="crusades-inner">
+            <div className="crusades-heading">
+              <div>
+                <p className="eyebrow">Ministry in action</p>
+                <h2 id="crusades-heading">Crusades &amp; deliverance services</h2>
+              </div>
+              <p className="crusades-note">
+                Illustrative AI-generated scenes—not photographs of specific G.G.M.C. events.
+              </p>
+            </div>
+            <div className="crusades-photo-grid">
+              <figure className="crusades-photo-card">
+                <img
+                  className="crusades-photo"
+                  src={kenyanCrusadeCrowd}
+                  alt="A large Kenyan crusade gathering at sunset, with worshippers raising their hands"
+                  width={1536}
+                  height={1024}
+                  loading="lazy"
+                />
+                <figcaption>
+                  <span className="crusades-photo-number">01</span>
+                  <span className="crusades-photo-title">Mega crusade gathering</span>
+                </figcaption>
+              </figure>
+              <figure className="crusades-photo-card">
+                <img
+                  className="crusades-photo"
+                  src={kenyanDeliverancePrayer}
+                  alt="Pastoral prayer ministry offering compassionate support at a Kenyan church service"
+                  width={1200}
+                  height={1024}
+                  loading="lazy"
+                />
+                <figcaption>
+                  <span className="crusades-photo-number">02</span>
+                  <span className="crusades-photo-title">Prayer &amp; deliverance ministry</span>
+                </figcaption>
+              </figure>
+              <figure className="crusades-photo-card">
+                <img
+                  className="crusades-photo"
+                  src={kenyanEvangelismCrusade}
+                  alt="A Kenyan preacher sharing the Gospel with a large outdoor crowd"
+                  width={1200}
+                  height={1024}
+                  loading="lazy"
+                />
+                <figcaption>
+                  <span className="crusades-photo-number">03</span>
+                  <span className="crusades-photo-title">Open-air Gospel outreach</span>
+                </figcaption>
+              </figure>
             </div>
           </div>
         </section>

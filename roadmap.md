@@ -1,3 +1,4 @@
+- [x] Add a homepage photo section for Kenyan crusades and deliverance ministry.
 - [x] Add the supplied Sunday service time and Blue Ribbon location with directions.
 - [ ] Add personalized visitor directions using travel mode and starting point through AI Gateway.
 - [x] Add role-based pastor biographies using only confirmed church information.
