@@ -15,6 +15,8 @@ const crusadePhotos = [
   { src: crusadeEveningGathering.url, w: 1600, h: 899, title: "Evening Gospel gathering", alt: "Families and children gathered for an evening crusade service" },
   { src: crusadeDeliverancePrayer.url, w: 1280, h: 720, title: "Prayer & deliverance ministry", alt: "Pastors praying for people during a deliverance service" },
 ];
+import thanksgivingPoster from "@/assets/thanksgiving-service-2026.jpg.asset.json";
+import crusadePoster from "@/assets/end-of-year-crusade-2026.jpg.asset.json";
 import pastorsPortrait from "@/assets/pastors-vincent.jpg.asset.json";
 
 const scriptures = [
@@ -65,6 +67,7 @@ function HomePage() {
           <a href="#mission">Mission</a>
           <a href="#history">Our story</a>
           <a href="#pastors">Pastors</a>
+          <a href="#upcoming">Upcoming</a>
           <a href="#visit">Visit</a>
           <Link to="/events">Events</Link>
           <a href="#scripture">Scripture</a>
@@ -279,6 +282,23 @@ function HomePage() {
                   congregation.
                 </p>
               </div>
+            </div>
+          </div>
+        </section>
+
+        <section className="upcoming-section" id="upcoming" aria-labelledby="upcoming-heading">
+          <div className="upcoming-inner">
+            <p className="eyebrow">Upcoming events</p>
+            <h2 id="upcoming-heading">Join us this December</h2>
+            <div className="upcoming-grid">
+              <figure className="upcoming-card">
+                <img src={thanksgivingPoster.url} alt="Yearly Thanksgiving Service and Celebration Party, 13th December 2026, 9:00am to 2:00pm at Glorious Gospel Miracle Centre" width={1024} height={1536} loading="lazy" />
+                <figcaption><h3>Yearly Thanksgiving Service &amp; Celebration Party</h3><p>13 Dec 2026 · 9:00 a.m.–2:00 p.m. · G.G.M.C.</p></figcaption>
+              </figure>
+              <figure className="upcoming-card">
+                <img src={crusadePoster.url} alt="6 Days End of Year Crusade, 22–27 December at Nyamemiso Full Gospel, Kegati, Kisii County, with Rev. Vincent Lukalia speaking" width={1180} height={1280} loading="lazy" />
+                <figcaption><h3>6 Days End of Year Crusade</h3><p>22–27 Dec · Nyamemiso Full Gospel, Kegati, Kisii · Rev. Vincent Lukalia speaking</p></figcaption>
+              </figure>
             </div>
           </div>
         </section>
