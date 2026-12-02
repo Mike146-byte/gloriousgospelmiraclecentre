@@ -4,9 +4,17 @@ import { ArrowDown, ArrowUpRight, BookOpen, Clock3, Globe2, HeartHandshake, MapP
 import { Button } from "@/components/ui/button";
 import worshipGathering from "@/assets/worship-gathering.jpg";
 import kenyanWorship from "@/assets/kenyan-worship.jpg";
-import kenyanCrusadeCrowd from "@/assets/kenyan-crusade-crowd.jpg";
-import kenyanDeliverancePrayer from "@/assets/kenyan-deliverance-prayer.jpg";
-import kenyanEvangelismCrusade from "@/assets/kenyan-evangelism-crusade.jpg";
+import crusadeWorshipCrowd from "@/assets/crusade-worship-crowd.jpg.asset.json";
+import crusadeEveningGathering from "@/assets/crusade-evening-gathering.jpg.asset.json";
+import crusadeNightStage from "@/assets/crusade-night-stage.jpg.asset.json";
+import crusadeDeliverancePrayer from "@/assets/crusade-deliverance-prayer.jpg.asset.json";
+
+const crusadePhotos = [
+  { src: crusadeWorshipCrowd.url, w: 1920, h: 1076, title: "Open-air crusade worship", alt: "Worshippers raising their hands at a G.G.M.C. open-air crusade" },
+  { src: crusadeNightStage.url, w: 963, h: 1280, title: "Healing & deliverance crusade", alt: "Ministers on stage at the G.G.M.C. healing and deliverance crusade at night" },
+  { src: crusadeEveningGathering.url, w: 1600, h: 899, title: "Evening Gospel gathering", alt: "Families and children gathered for an evening crusade service" },
+  { src: crusadeDeliverancePrayer.url, w: 1280, h: 720, title: "Prayer & deliverance ministry", alt: "Pastors praying for people during a deliverance service" },
+];
 import pastorsPortrait from "@/assets/pastors-vincent.jpg.asset.json";
 
 const scriptures = [
@@ -217,53 +225,18 @@ function HomePage() {
                 <p className="eyebrow">Ministry in action</p>
                 <h2 id="crusades-heading">Crusades &amp; deliverance services</h2>
               </div>
-              <p className="crusades-note">
-                Illustrative AI-generated scenes—not photographs of specific G.G.M.C. events.
-              </p>
+              <p className="crusades-note">Moments from G.G.M.C. crusades and services.</p>
             </div>
             <div className="crusades-photo-grid">
-              <figure className="crusades-photo-card">
-                <img
-                  className="crusades-photo"
-                  src={kenyanCrusadeCrowd}
-                  alt="A large Kenyan crusade gathering at sunset, with worshippers raising their hands"
-                  width={1536}
-                  height={1024}
-                  loading="lazy"
-                />
-                <figcaption>
-                  <span className="crusades-photo-number">01</span>
-                  <span className="crusades-photo-title">Mega crusade gathering</span>
-                </figcaption>
-              </figure>
-              <figure className="crusades-photo-card">
-                <img
-                  className="crusades-photo"
-                  src={kenyanDeliverancePrayer}
-                  alt="Pastoral prayer ministry offering compassionate support at a Kenyan church service"
-                  width={1200}
-                  height={1024}
-                  loading="lazy"
-                />
-                <figcaption>
-                  <span className="crusades-photo-number">02</span>
-                  <span className="crusades-photo-title">Prayer &amp; deliverance ministry</span>
-                </figcaption>
-              </figure>
-              <figure className="crusades-photo-card">
-                <img
-                  className="crusades-photo"
-                  src={kenyanEvangelismCrusade}
-                  alt="A Kenyan preacher sharing the Gospel with a large outdoor crowd"
-                  width={1200}
-                  height={1024}
-                  loading="lazy"
-                />
-                <figcaption>
-                  <span className="crusades-photo-number">03</span>
-                  <span className="crusades-photo-title">Open-air Gospel outreach</span>
-                </figcaption>
-              </figure>
+              {crusadePhotos.map((photo, index) => (
+                <figure className="crusades-photo-card" key={photo.title}>
+                  <img className="crusades-photo" src={photo.src} alt={photo.alt} width={photo.w} height={photo.h} loading="lazy" />
+                  <figcaption>
+                    <span className="crusades-photo-number">0{index + 1}</span>
+                    <span className="crusades-photo-title">{photo.title}</span>
+                  </figcaption>
+                </figure>
+              ))}
             </div>
           </div>
         </section>
