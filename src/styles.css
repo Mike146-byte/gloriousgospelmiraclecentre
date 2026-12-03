@@ -615,7 +615,7 @@
   display: grid;
   min-height: 500px;
   grid-template-columns: repeat(12, minmax(0, 1fr));
-  grid-template-rows: repeat(2, 400px);
+  grid-template-rows: repeat(2, 400px) 480px;
   gap: 14px;
 }
 
@@ -637,6 +637,10 @@
 .crusades-photo-card:nth-child(2),
 .crusades-photo-card:nth-child(3) {
   grid-column: span 5;
+}
+
+.crusades-photo-card:nth-child(5) {
+  grid-column: 1 / -1;
 }
 
 .crusades-photo {
@@ -1252,11 +1256,10 @@
     gap: 12px;
   }
 
-  .crusades-photo-card:first-child,
-  .crusades-photo-card:nth-child(2),
-  .crusades-photo-card:nth-child(3) {
+  .crusades-photo-card:nth-child(n) {
     grid-column: 1;
     grid-row: auto;
+    width: 100%;
   }
 
   .crusades-photo {

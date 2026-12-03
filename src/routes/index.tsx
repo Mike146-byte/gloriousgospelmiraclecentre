@@ -8,12 +8,14 @@ import crusadeWorshipCrowd from "@/assets/crusade-worship-crowd.jpg.asset.json";
 import crusadeEveningGathering from "@/assets/crusade-evening-gathering.jpg.asset.json";
 import crusadeNightStage from "@/assets/crusade-night-stage.jpg.asset.json";
 import crusadeDeliverancePrayer from "@/assets/crusade-deliverance-prayer.jpg.asset.json";
+import crusadeSunsetGathering from "@/assets/crusade-sunset-gathering.jpg.asset.json";
 
 const crusadePhotos = [
   { src: crusadeWorshipCrowd.url, w: 1920, h: 1076, title: "Open-air crusade worship", alt: "Worshippers raising their hands at a G.G.M.C. open-air crusade" },
   { src: crusadeNightStage.url, w: 963, h: 1280, title: "Healing & deliverance crusade", alt: "Ministers on stage at the G.G.M.C. healing and deliverance crusade at night" },
   { src: crusadeEveningGathering.url, w: 1600, h: 899, title: "Evening Gospel gathering", alt: "Families and children gathered for an evening crusade service" },
   { src: crusadeDeliverancePrayer.url, w: 1280, h: 720, title: "Prayer & deliverance ministry", alt: "Pastors praying for people during a deliverance service" },
+  { src: crusadeSunsetGathering.url, w: 1280, h: 720, title: "Open-air worship at sunset", alt: "Worshippers gathered for an open-air crusade at sunset" },
 ];
 import thanksgivingPoster from "@/assets/thanksgiving-service-2026.jpg.asset.json";
 import crusadePoster from "@/assets/end-of-year-crusade-2026.jpg.asset.json";
