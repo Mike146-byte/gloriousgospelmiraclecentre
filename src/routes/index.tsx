@@ -401,7 +401,15 @@ function HomePage() {
 
       <footer className="site-footer">
         <Link className="footer-brand" to="/">G.G.M.C.</Link>
-        <p>Rooted in the Word. Established in Holiness.</p>
+        <p className="footer-tagline">Rooted in the Word. Established in Holiness.</p>
+        <div className="footer-contact">
+          <p className="footer-contact-heading">Need help, prayer, or directions?</p>
+          <div className="footer-contact-links">
+            <a href="tel:+254708110115">+254 708 110 115</a>
+            <a href="mailto:vincentlukaliangoyi@gmail.com">vincentlukaliangoyi@gmail.com</a>
+            <a href="#visit">Get directions</a>
+          </div>
+        </div>
         <a href="#welcome-heading">Home <ArrowUpRight aria-hidden="true" /></a>
       </footer>
     </div>
