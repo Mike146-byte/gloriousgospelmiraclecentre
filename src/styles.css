@@ -114,6 +114,7 @@
   --church-ink: oklch(0.19 0.052 244);
   --church-blue: oklch(0.35 0.075 242);
   --church-teal: oklch(0.63 0.085 208);
+  --church-pumpkin: oklch(0.82 0.148 77);
   --church-mist: oklch(0.94 0.024 215);
   --church-paper: oklch(0.985 0.007 218);
   --church-white: oklch(0.995 0.003 224);
@@ -461,8 +462,8 @@
   min-height: 330px;
   flex-direction: column;
   justify-content: center;
-  background: var(--church-ink);
-  color: var(--church-deep-foreground);
+  background: var(--church-pumpkin);
+  color: var(--church-ink);
 }
 
 .mission-card {
@@ -530,7 +531,8 @@
   position: absolute;
   top: 10px;
   right: 27px;
-  color: oklch(0.69 0.091 205 / 24%);
+  color: var(--church-ink);
+  opacity: 0.14;
   font-family: var(--font-display);
   font-size: 130px;
   line-height: 1;
@@ -540,7 +542,7 @@
   position: relative;
   z-index: 1;
   margin-bottom: 21px;
-  color: oklch(0.76 0.08 204);
+  color: var(--church-ink);
 }
 
 .motto-card h3 {
@@ -552,7 +554,7 @@
   width: 54px;
   height: 2px;
   margin-top: 22px;
-  background: var(--church-teal);
+  background: var(--church-ink);
 }
 
 .mission-signature {
