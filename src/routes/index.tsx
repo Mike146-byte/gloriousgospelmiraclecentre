@@ -274,7 +274,7 @@ function HomePage() {
                 </p>
                 <p className="pastor-bio">
                   <a href="tel:+254708110115">+254 708 110 115</a> ·{" "}
-                  <a href="mailto:vincentlukaliangoyi@gmail.com">vincentlukaliangoyi@gmail.com</a>
+                  <a href="mailto:vincentlukaliaingoyi@g.mail.com">vincentlukaliaingoyi@g.mail.com</a>
                 </p>
               </div>
               <div>
@@ -406,7 +406,7 @@ function HomePage() {
           <p className="footer-contact-heading">Need help, prayer, or directions?</p>
           <div className="footer-contact-links">
             <a href="tel:+254708110115">+254 708 110 115</a>
-            <a href="mailto:vincentlukaliangoyi@gmail.com">vincentlukaliangoyi@gmail.com</a>
+            <a href="mailto:vincentlukaliaingoyi@g.mail.com">vincentlukaliaingoyi@g.mail.com</a>
             <a href="#visit">Get directions</a>
           </div>
         </div>
