@@ -10,6 +10,7 @@ import crusadeNightStage from "@/assets/crusade-night-stage.jpg.asset.json";
 import crusadeDeliverancePrayer from "@/assets/crusade-deliverance-prayer.jpg.asset.json";
 import crusadeSunsetGathering from "@/assets/crusade-sunset-gathering.jpg.asset.json";
 import churchServicePhoto from "@/assets/church-service.jpg.asset.json";
+import churchServiceCongregation from "@/assets/church-service-congregation.jpg.asset.json";
 
 const crusadePhotos = [
   { src: crusadeWorshipCrowd.url, w: 1920, h: 1076, title: "Open-air crusade worship", alt: "Worshippers raising their hands at a G.G.M.C. open-air crusade" },
@@ -371,16 +372,28 @@ function HomePage() {
               <p className="eyebrow">A family gathered in worship</p>
               <h2 id="church-service-heading">Church service at G.G.M.C.</h2>
             </div>
-            <figure className="church-service-figure">
-              <img
-                src={churchServicePhoto.url}
-                alt="Congregation gathered during a church service as a minister speaks at the front"
-                width={1600}
-                height={780}
-                loading="lazy"
-              />
-              <figcaption>Worship and fellowship at Glorious Gospel Miracle Centre.</figcaption>
-            </figure>
+            <div className="church-service-gallery">
+              <figure className="church-service-figure">
+                <img
+                  src={churchServicePhoto.url}
+                  alt="Congregation gathered during a church service as a minister speaks at the front"
+                  width={1600}
+                  height={780}
+                  loading="lazy"
+                />
+                <figcaption>Worship and fellowship at Glorious Gospel Miracle Centre.</figcaption>
+              </figure>
+              <figure className="church-service-figure">
+                <img
+                  src={churchServiceCongregation.url}
+                  alt="Members of the G.G.M.C. congregation gathered for a church service in Kiganjo"
+                  width={1600}
+                  height={1200}
+                  loading="lazy"
+                />
+                <figcaption>Church members gathered for service in Kiganjo.</figcaption>
+              </figure>
+            </div>
           </div>
         </section>
 
